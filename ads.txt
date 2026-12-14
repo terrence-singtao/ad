@@ -873,6 +873,7 @@ rubiconproject.com, 24246, RESELLER, 0bfd66d529a55807
 
 #EMBI-Media
 embi-media.com, 0597, DIRECT
+improvedigital.com, 3070, DIRECT
 google.com, pub-7563003856700220, DIRECT, f08c47fec0942fa0
 google.com, pub-2768830610135793, DIRECT, f08c47fec0942fa0
 google.com, pub-8876086160451993, DIRECT, f08c47fec0942fa0
