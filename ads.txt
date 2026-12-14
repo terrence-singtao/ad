@@ -1640,6 +1640,9 @@ adagio.io, 1290, RESELLER
 
 # AdPushup Ads.txt
 adpushup.com, cd7189222a2c3b706a2ba991c56e8ee3, DIRECT, b0b8ff8485794fdd
+adpushup.com, 0407f5b6f83bdc114b7aa79af86fd2af, DIRECT, b0b8ff8485794fdd
+MANAGERDOMAIN=adpushup.com
+OWNERDOMAIN=singtao.ca
 
 #ADX
 google.com, pub-8933329999391104, RESELLER, f08c47fec0942fa0
